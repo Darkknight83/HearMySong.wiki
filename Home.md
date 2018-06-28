@@ -5,4 +5,4 @@
 + Mobiles Interaktionsdesign
 + Java Klassen
 + JPA Queries & DB installieren
-+ Calls an Spotify
++ Calls an Spotify testen
