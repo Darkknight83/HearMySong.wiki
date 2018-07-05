@@ -11,8 +11,8 @@ Es wird folgendes Schema benötigt, auf das der Nutzer vollen Zugriff hat:\
 ``hear_my_song``
 
 ## Wildfly AS
-Der Wildfly Applicationserver kann vorkonfiguriert unter ``TODO`` heruntergeladen werden.\
-Folgende Dinge sind bereits eingerichtet:\
+Der Wildfly Applicationserver kann vorkonfiguriert [hier heruntergeladen](https://1drv.ms/u/s!Aqpm-VlD9DNMib98gdPmorQFcZSkvg) werden.\
+Folgende Dinge sind bereits eingerichtet:
 1. Datenbanktreiber
 2. Datasource zur oben eingerichteten MySQL-Datenbank
 3. Backend des Projekts
