@@ -1,7 +1,10 @@
-# Was wird eingerichtet?
-1. Datenbank
-2. Wildfly AS
+# Was wird gemacht?
+1. Datenbank einrichten
+2. Wildfly AS einrichten
+3. Funktion testen
 
+# Einrichten
+Folgend werden die Datenbank und der Wildlfy AS eingerichtet.
 ## Datenbank
 > Voraussetzung ist ein installierter MySQL-Server und die Möglichkeit Schema und Nutzer anzulegen
 
@@ -36,3 +39,10 @@ Dort sind folgende Schritte durchzuführen:
 6. ``Finish`` klicken
 
 ![Aktualisierung des Backends](https://i.imgur.com/tWPmFGa.png)
+
+# Funktionstest
+Zum Testen der Funktion stehen zwei Webservices bereit:
+1. Hinzufügen einer Ressource zur Datenbank\
+`curl -X PUT localhost:8080/hear-my-song-web/rest/test/add/Max/Mustermann`
+2. Abrufen der hinzugefügten Ressource\
+`curl -X GET localhost:8080/hear-my-song-web/rest/test/Mustermann`
